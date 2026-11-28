@@ -4,6 +4,7 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  NPM_CONFIG_ONNXRUNTIME_NODE_INSTALL_CUDA = "skip"
 
 [[redirects]]
   from = "/*"
